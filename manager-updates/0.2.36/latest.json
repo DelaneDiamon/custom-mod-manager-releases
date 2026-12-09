@@ -1,0 +1,9 @@
+{
+  "version": "0.2.36",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/DelaneDiamon/custom-mod-manager-releases/releases/download/custom-mod-manager-v0.2.36/Custom-Mod-Manager-0.2.36-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUnVSMExLNWJWZVRHc0gzak01QnNreTI1dnBLL2h4K3E1YVorS2pKbjNtSmVwOEJrL1lCQnVQVnFpTi9hWk9aWW41Y2pLRmFacjNzVWVwWHdTcHZ5NXFzd2ZoVEwwclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg0Mjk5CWZpbGU6Q3VzdG9tLU1vZC1NYW5hZ2VyLTAuMi4zNi13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMzYKWXNGbW9UaEkrQk4reFZTZ2dTZkNKVU92UTUzWlozVTB1MUVCclEvU1MyRmR0d3hML0JuOCtOc0w4dEpJT05CYzhYZkpMaDlhZjhYRVV6M2V3UnhvQWc9PQo="
+    }
+  }
+}

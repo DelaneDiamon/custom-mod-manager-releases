@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "managerVersion": "0.2.40",
+  "sourceRepository": "DelaneDiamon/custom-mod-manager (private)",
+  "sourceTag": "v0.2.40",
+  "sourceCommit": "667a62215ba1c4f66b46bdbb10adb255409d5611",
+  "assets": {
+    "Custom-Mod-Manager-0.2.40-windows-x64-setup.exe": {
+      "size": 6520603,
+      "sha256": "4fe58f09385c2b2eca39768fd3c98e5ae8cb54b6ac086d8ad787fe0ac604e210"
+    },
+    "Custom-Mod-Manager-0.2.40-windows-x64-setup.exe.sig": {
+      "size": 464,
+      "sha256": "b5e9155421606dde15c48334d110f3406a1ca87461baa8ccb3b7a347ee25782c"
+    },
+    "latest.json": {
+      "size": 733,
+      "sha256": "5aaab722fe6c9d78abb10e736d7ceb83c9be6ef6f86f61dcd1005f3f12d579be"
+    },
+    "Satchel-0.2.40-windows-x64-setup.exe": {
+      "size": 6520603,
+      "sha256": "4fe58f09385c2b2eca39768fd3c98e5ae8cb54b6ac086d8ad787fe0ac604e210"
+    },
+    "SHA256SUMS-windows-x64.txt": {
+      "size": 413,
+      "sha256": "2d59126d3fe22515c9a4b91048d19419875b4d30745ab0e84eb319bbdb93857e"
+    }
+  }
+}
